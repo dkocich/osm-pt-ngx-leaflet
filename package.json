@@ -91,7 +91,7 @@
     "rxjs-compat": "~6.6.7",
     "stylelint": "16.12.0",
     "stylelint-config-standard": "36.0.1",
-    "tslib": "2.6.2",
+    "tslib": "2.9.1",
     "xmlbuilder": "15.1.1",
     "zone.js": "~0.13.1"
   },
